@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "Android Auto+ HUD test (donaldchi)",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000DA",
+      "name": "Android Auto+",
+      "version": "3.8.3-hud1",
+      "versionCode": 83,
+      "summary": "TEST, not tried in a car: Android Auto+ 3.8.3 with changes to the head-up display. Only try it parked.",
+      "author": "aaayd, HUD test by donaldchi",
+      "url": "packages/0x000000DA-3.8.3-hud1.zip",
+      "size": 1911636,
+      "sha256": "f1d03d34170f60148332480cda9deca507ed50a8c7a05a247ef30170b7661ec4",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
