@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.3-hud7",
-      "versionCode": 89,
-      "summary": "HUD test for an IHU 3.2, not tried in a car yet: long words in parts, larger junctions. With hud6 the unit restarted twice, cause not known",
+      "version": "3.8.3-hud8",
+      "versionCode": 90,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: the distance to the turn in white steps, away from the arrow. With hud6 the unit restarted twice, cause not known",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.3-hud7.zip",
-      "size": 1933416,
-      "sha256": "4b7b22bb1a893aaadf1e661e7d236315060b1787764dd95c518fe61771ac2a3e",
+      "url": "packages/0x000000DA-3.8.3-hud8.zip",
+      "size": 1933620,
+      "sha256": "b181dfa3407d4e962a0949284995ef9dd4ab966b94ca592e8dcc9daf8b68f5be",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.3-hud7",
+          "versionCode": 89,
+          "url": "packages/0x000000DA-3.8.3-hud7.zip",
+          "size": 1933416,
+          "sha256": "4b7b22bb1a893aaadf1e661e7d236315060b1787764dd95c518fe61771ac2a3e",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.3-hud6",
           "versionCode": 88,
