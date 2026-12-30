@@ -8,7 +8,7 @@
       "name": "Android Auto+",
       "version": "3.8.3-hud3",
       "versionCode": 85,
-      "summary": "TEST, not tried in a car: writes down why the head-up display stays empty (Android Auto+ 3.8.3). Only try it parked.",
+      "summary": "TEST, not tried in a car: another way to the head-up display (Android Auto+ 3.8.3). Only try it parked.",
       "author": "aaayd, HUD test by donaldchi",
       "url": "packages/0x000000DA-3.8.3-hud3.zip",
       "size": 1917401,
