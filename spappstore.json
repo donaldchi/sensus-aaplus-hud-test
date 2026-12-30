@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.3-hud5",
-      "versionCode": 87,
-      "summary": "Test build for an IHU 3.2: the head-up display's settings on a page of their own, our own arrow (off) no longer refused, arrival time before setting off. Parked only, not tried in a car",
+      "version": "3.8.3-hud6",
+      "versionCode": 88,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: junctions, a tour of all pictures, and the end of the route on the driver display's map",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.3-hud5.zip",
-      "size": 1925702,
-      "sha256": "6e90afeaf1b23747691241980c197901ddc3613a9efbb445570f8a988000c8ae",
+      "url": "packages/0x000000DA-3.8.3-hud6.zip",
+      "size": 1931829,
+      "sha256": "838c8f60f588ead700aeb258b99b343beab38fc63be0d55486bd5c6dba558905",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.3-hud5",
+          "versionCode": 87,
+          "url": "packages/0x000000DA-3.8.3-hud5.zip",
+          "size": 1925702,
+          "sha256": "6e90afeaf1b23747691241980c197901ddc3613a9efbb445570f8a988000c8ae",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.3-hud4",
           "versionCode": 86,
