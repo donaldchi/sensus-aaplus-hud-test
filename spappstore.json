@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.3-hud10",
-      "versionCode": 92,
-      "summary": "HUD test for an IHU 3.2, not tried in a car yet: lyrics in the place of the arrow, parked only, off at first. With hud6 the unit restarted twice, cause not known",
+      "version": "3.8.3-hud11",
+      "versionCode": 93,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: lyrics at the arrow keep up with the song (parked only, off at first). With hud6 the unit restarted twice, cause not known",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.3-hud10.zip",
-      "size": 1963695,
-      "sha256": "630b745a1ddb63b881f516d95d90ab7fe1acf2ca26370443dab09a70e6467667",
+      "url": "packages/0x000000DA-3.8.3-hud11.zip",
+      "size": 1964253,
+      "sha256": "008264e3eb4eb08dbc688fc8ee8cee8c7c2394d3ae74e345905306671a703591",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.3-hud10",
+          "versionCode": 92,
+          "url": "packages/0x000000DA-3.8.3-hud10.zip",
+          "size": 1963695,
+          "sha256": "630b745a1ddb63b881f516d95d90ab7fe1acf2ca26370443dab09a70e6467667",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.3-hud9",
           "versionCode": 91,
