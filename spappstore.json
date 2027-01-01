@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.12-hud13",
-      "versionCode": 95,
-      "summary": "HUD test for an IHU 3.2, not tried in a car yet: hud12, and Wi-Fi that was away connects again by itself. With hud6 the unit restarted twice, cause not known",
+      "version": "3.8.12-hud14",
+      "versionCode": 96,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: keeps the log of a sudden restart. The unit restarts now and then with these builds, cause not proven",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.12-hud13.zip",
-      "size": 1963124,
-      "sha256": "0607d25f910c50126b9b3256de4eca91d8d6d4b601d83b126948c6665f992bfe",
+      "url": "packages/0x000000DA-3.8.12-hud14.zip",
+      "size": 1920366,
+      "sha256": "c52f5df1ddfdd54d93d773ce8ae36e447460559de428b247c9caa73a39308392",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.12-hud13",
+          "versionCode": 95,
+          "url": "packages/0x000000DA-3.8.12-hud13.zip",
+          "size": 1963124,
+          "sha256": "0607d25f910c50126b9b3256de4eca91d8d6d4b601d83b126948c6665f992bfe",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.12-hud12",
           "versionCode": 94,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.8.3-hud2.zip",
           "size": 1913271,
           "sha256": "34a82f682c3597fa675a407962954a85252618adface75c156ba998db41ee30e",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.8.3-hud1",
-          "versionCode": 83,
-          "url": "packages/0x000000DA-3.8.3-hud1.zip",
-          "size": 1911636,
-          "sha256": "f1d03d34170f60148332480cda9deca507ed50a8c7a05a247ef30170b7661ec4",
           "ihu": [
             "3.2"
           ]
