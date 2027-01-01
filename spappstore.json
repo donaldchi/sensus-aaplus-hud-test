@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.12-hud14",
-      "versionCode": 96,
-      "summary": "HUD test for an IHU 3.2, not tried in a car yet: keeps the log of a sudden restart. The unit restarts now and then with these builds, cause not proven",
+      "version": "3.8.12-hud15",
+      "versionCode": 97,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: a turn over 400 m away is straight on. The unit restarts now and then with these builds, cause not proven",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.12-hud14.zip",
-      "size": 1920366,
-      "sha256": "c52f5df1ddfdd54d93d773ce8ae36e447460559de428b247c9caa73a39308392",
+      "url": "packages/0x000000DA-3.8.12-hud15.zip",
+      "size": 1965755,
+      "sha256": "219726798807b501c3914dd76ca4d002cfc936024daa39206e29a9fb1aae21e9",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.12-hud14",
+          "versionCode": 96,
+          "url": "packages/0x000000DA-3.8.12-hud14.zip",
+          "size": 1920366,
+          "sha256": "c52f5df1ddfdd54d93d773ce8ae36e447460559de428b247c9caa73a39308392",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.12-hud13",
           "versionCode": 95,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.8.3-hud3.zip",
           "size": 1917401,
           "sha256": "89ceeb1ae9bb72b7f8f51a0a611f426889ee91dc662cf5a147f988fdccb0e564",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.8.3-hud2",
-          "versionCode": 84,
-          "url": "packages/0x000000DA-3.8.3-hud2.zip",
-          "size": 1913271,
-          "sha256": "34a82f682c3597fa675a407962954a85252618adface75c156ba998db41ee30e",
           "ihu": [
             "3.2"
           ]
