@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.12-hud12",
-      "versionCode": 94,
-      "summary": "HUD test for an IHU 3.2, not tried in a car yet: 3.8.12, roundabouts and lanes put right, more careful with the car's program. With hud6 the unit restarted twice, cause not known",
+      "version": "3.8.12-hud13",
+      "versionCode": 95,
+      "summary": "HUD test for an IHU 3.2, not tried in a car yet: hud12, and Wi-Fi that was away connects again by itself. With hud6 the unit restarted twice, cause not known",
       "author": "aaayd, HUD test by donaldchi",
-      "url": "packages/0x000000DA-3.8.12-hud12.zip",
-      "size": 1965998,
-      "sha256": "39b504f37705740a8f4d2125919fd2b0c7545716c32efb44c2cbac902d900600",
+      "url": "packages/0x000000DA-3.8.12-hud13.zip",
+      "size": 1963124,
+      "sha256": "0607d25f910c50126b9b3256de4eca91d8d6d4b601d83b126948c6665f992bfe",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.12-hud12",
+          "versionCode": 94,
+          "url": "packages/0x000000DA-3.8.12-hud12.zip",
+          "size": 1965998,
+          "sha256": "39b504f37705740a8f4d2125919fd2b0c7545716c32efb44c2cbac902d900600",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.3-hud11",
           "versionCode": 93,
